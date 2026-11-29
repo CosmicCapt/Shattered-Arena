@@ -10,7 +10,6 @@
 // The map is only reloaded after a match, so every hero, item and soul starts fresh for the next one.
 // The hero pick runs on the match map (a reload in between made the mod's screens unreliable).
 import {
-  bystanderStates,
   Cast,
   cursorFree,
   freeCursor,
@@ -26,6 +25,7 @@ import {
   type Want,
 } from 'modlock'
 import { run } from 'modlock/console'
+import { bystanderStates } from 'modlock/kit' // moved to modlock/kit in Modlock 0.1.121
 
 import { botJoined, botsJoining, botsReset, botsTick, replaceBot } from './bots' // Bots
 import {
